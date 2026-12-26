@@ -1,0 +1,1305 @@
+{
+  "desktop": {
+    "url": "http://localhost:4217/",
+    "observations": [
+      {
+        "criterion": "AC-1/AC-3",
+        "value": {
+          "intro": {
+            "text": "",
+            "icon": true,
+            "x": 36,
+            "y": 36,
+            "width": 44,
+            "overflow": false
+          },
+          "board": {
+            "text": "",
+            "icon": true,
+            "x": 36,
+            "y": 36,
+            "width": 44,
+            "overflow": false
+          },
+          "keyboardFocus": true,
+          "loopContinuous": true,
+          "playCue": "playing"
+        }
+      },
+      {
+        "criterion": "AC-4",
+        "value": {
+          "normalSpin": "one start, five audible rollers and clacks, no win",
+          "landings": [
+            0,
+            102,
+            201,
+            298,
+            390
+          ]
+        }
+      },
+      {
+        "criterion": "AC-4",
+        "value": {
+          "delayedFrameClacks": 5,
+          "individualClackGain": 0.30410524493997143,
+          "winAfterPublication": true
+        }
+      },
+      {
+        "criterion": "AC-3",
+        "value": {
+          "loopWrap": true,
+          "duration": 16
+        }
+      },
+      {
+        "criterion": "AC-2/AC-4",
+        "value": {
+          "savedOn": "Ready and silent on reload",
+          "fromPlay": "music and Play cue",
+          "restoredWin": "silent"
+        }
+      },
+      {
+        "criterion": "AC-1/AC-2/AC-5",
+        "value": {
+          "mutedImmediately": true,
+          "staleCuesAfterReenable": 0,
+          "backInterrupts": true,
+          "savedOffSilent": true,
+          "pageErrors": []
+        }
+      }
+    ],
+    "errors": [],
+    "traces": {
+      "normal": [
+        {
+          "event": "play",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 329,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "playing",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 593,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "play",
+          "clip": "play",
+          "id": 1,
+          "time": 895,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75
+        },
+        {
+          "event": "playing",
+          "clip": "play",
+          "id": 1,
+          "time": 963,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin.  Loading board…"
+        },
+        {
+          "event": "ended",
+          "clip": "play",
+          "id": 1,
+          "time": 1564,
+          "position": 0.52,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "spin",
+          "id": 2,
+          "time": 1793,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 1795,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 1795,
+          "position": 0.08,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 1795,
+          "position": 0.16,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 1795,
+          "position": 0.24,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 1795,
+          "position": 0.32,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "playing",
+          "clip": "spin",
+          "id": 2,
+          "time": 1990,
+          "position": 0.016732,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 1990,
+          "position": 0.01508,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 2007,
+          "position": 0.333803,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 2007,
+          "position": 0.253152,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 2007,
+          "position": 0.172532,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 2007,
+          "position": 0.091909,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "ended",
+          "clip": "spin",
+          "id": 2,
+          "time": 2275,
+          "position": 0.210045,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 2450,
+          "position": 0.400847,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 8,
+          "time": 2450,
+          "position": 0,
+          "rate": 0.88,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 2552,
+          "position": 0.007839,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 8,
+          "time": 2552,
+          "position": 0.002625,
+          "rate": 0.88,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 2552,
+          "position": 0.575925,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 9,
+          "time": 2552,
+          "position": 0,
+          "rate": 0.94,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 9,
+          "time": 2634,
+          "position": 0.000082,
+          "rate": 0.94,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 2650,
+          "position": 0.017042,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 2650,
+          "position": 0.776555,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 10,
+          "time": 2651,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 10,
+          "time": 2732,
+          "position": 0.01161,
+          "rate": 1,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "ended",
+          "clip": "reel-stop",
+          "id": 8,
+          "time": 2748,
+          "position": 0.085011,
+          "rate": 0.88,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 2748,
+          "position": 0.077005,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 11,
+          "time": 2748,
+          "position": 0,
+          "rate": 1.06,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "ended",
+          "clip": "reel-stop",
+          "id": 9,
+          "time": 2809,
+          "position": 0.085011,
+          "rate": 0.94,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 11,
+          "time": 2824,
+          "position": 0,
+          "rate": 1.06,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 2840,
+          "position": 0.305645,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 12,
+          "time": 2840,
+          "position": 0,
+          "rate": 1.12,
+          "volume": 0.68,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "ended",
+          "clip": "reel-stop",
+          "id": 10,
+          "time": 2872,
+          "position": 0.085011,
+          "rate": 1,
+          "volume": 0.68,
+          "status": "No win."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 12,
+          "time": 2873,
+          "position": 0,
+          "rate": 1.12,
+          "volume": 0.68,
+          "status": "No win."
+        },
+        {
+          "event": "ended",
+          "clip": "reel-stop",
+          "id": 11,
+          "time": 2975,
+          "position": 0.085011,
+          "rate": 1.06,
+          "volume": 0.68,
+          "status": "No win."
+        },
+        {
+          "event": "ended",
+          "clip": "reel-stop",
+          "id": 12,
+          "time": 3039,
+          "position": 0.085011,
+          "rate": 1.12,
+          "volume": 0.68,
+          "status": "No win."
+        }
+      ],
+      "delayed": [
+        {
+          "event": "play",
+          "clip": "spin",
+          "id": 2,
+          "time": 3243,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "No win."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 3245,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "No win."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 3245,
+          "position": 0.08,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "No win."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 3245,
+          "position": 0.16,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "No win."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 3245,
+          "position": 0.24,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "No win."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 3245,
+          "position": 0.32,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "No win."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 4368,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 8,
+          "time": 4368,
+          "position": 0,
+          "rate": 0.88,
+          "volume": 0.30410524493997143,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 4368,
+          "position": 0,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 9,
+          "time": 4368,
+          "position": 0,
+          "rate": 0.94,
+          "volume": 0.30410524493997143,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 4368,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 10,
+          "time": 4368,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.30410524493997143,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 4368,
+          "position": 0,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 11,
+          "time": 4368,
+          "position": 0,
+          "rate": 1.06,
+          "volume": 0.30410524493997143,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 4368,
+          "position": 0,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "reel-stop",
+          "id": 12,
+          "time": 4368,
+          "position": 0,
+          "rate": 1.12,
+          "volume": 0.30410524493997143,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "spin",
+          "id": 2,
+          "time": 4386,
+          "position": 0.210045,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 4386,
+          "position": 0,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 4386,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 4386,
+          "position": 0,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 4386,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 4386,
+          "position": 0,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "ended",
+          "clip": "spin",
+          "id": 2,
+          "time": 4386,
+          "position": 0.210045,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "play",
+          "clip": "win",
+          "id": 13,
+          "time": 4389,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 10,
+          "time": 4407,
+          "position": 0.006131,
+          "rate": 1,
+          "volume": 0.30410524493997143,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 11,
+          "time": 4407,
+          "position": 0.0065,
+          "rate": 1.06,
+          "volume": 0.30410524493997143,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 12,
+          "time": 4407,
+          "position": 0.006879,
+          "rate": 1.12,
+          "volume": 0.30410524493997143,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 8,
+          "time": 4407,
+          "position": 0.005405,
+          "rate": 0.88,
+          "volume": 0.30410524493997143,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "reel-stop",
+          "id": 9,
+          "time": 4407,
+          "position": 0.00578,
+          "rate": 0.94,
+          "volume": 0.30410524493997143,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "win",
+          "id": 13,
+          "time": 4415,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        }
+      ],
+      "mute": [
+        {
+          "event": "play",
+          "clip": "spin",
+          "id": 2,
+          "time": 887,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 888,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 888,
+          "position": 0.08,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 888,
+          "position": 0.16,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 888,
+          "position": 0.24,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "play",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 888,
+          "position": 0.32,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 888,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 888,
+          "position": 0.08,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 888,
+          "position": 0.16,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 888,
+          "position": 0.24,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 888,
+          "position": 0.32,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 888,
+          "position": 0.483617,
+          "rate": 1,
+          "volume": 0.4,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "play",
+          "id": 1,
+          "time": 888,
+          "position": 0.483647,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "pause",
+          "clip": "spin",
+          "id": 2,
+          "time": 888,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "rejected",
+          "clip": "reel-roll",
+          "id": 3,
+          "time": 999,
+          "position": 0,
+          "rate": 0.9,
+          "volume": 0.24,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "rejected",
+          "clip": "reel-roll",
+          "id": 4,
+          "time": 999,
+          "position": 0.08,
+          "rate": 0.9500000000000001,
+          "volume": 0.24,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "rejected",
+          "clip": "reel-roll",
+          "id": 5,
+          "time": 999,
+          "position": 0.16,
+          "rate": 1,
+          "volume": 0.24,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "rejected",
+          "clip": "reel-roll",
+          "id": 6,
+          "time": 999,
+          "position": 0.24,
+          "rate": 1.05,
+          "volume": 0.24,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "rejected",
+          "clip": "reel-roll",
+          "id": 7,
+          "time": 999,
+          "position": 0.32,
+          "rate": 1.1,
+          "volume": 0.24,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "rejected",
+          "clip": "spin",
+          "id": 2,
+          "time": 999,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Revealing result…",
+          "reason": "AbortError"
+        },
+        {
+          "event": "play",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 1446,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4,
+          "status": "Revealing result…"
+        },
+        {
+          "event": "playing",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 1488,
+          "position": 0.014352,
+          "rate": 1,
+          "volume": 0.4,
+          "status": "Revealing result…"
+        }
+      ],
+      "final": []
+    }
+  },
+  "phone": {
+    "url": "http://localhost:4217/",
+    "observations": [
+      {
+        "criterion": "AC-1/AC-2/AC-3/AC-4",
+        "value": {
+          "intro": {
+            "text": "",
+            "icon": true,
+            "x": 16,
+            "y": 16,
+            "width": 44,
+            "overflow": false
+          },
+          "board": {
+            "text": "",
+            "icon": true,
+            "x": 16,
+            "y": 16,
+            "width": 44,
+            "overflow": false
+          },
+          "readyViaSound": true,
+          "reducedMotionCues": [
+            "temple-loop",
+            "play",
+            "spin",
+            "win"
+          ],
+          "resetKeepsMusic": true
+        }
+      }
+    ],
+    "errors": [],
+    "traces": {
+      "final": [
+        {
+          "event": "play",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 77,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "playing",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 94,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "play",
+          "clip": "play",
+          "id": 1,
+          "time": 143,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75
+        },
+        {
+          "event": "playing",
+          "clip": "play",
+          "id": 1,
+          "time": 196,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin.  Loading board…"
+        },
+        {
+          "event": "ended",
+          "clip": "play",
+          "id": 1,
+          "time": 782,
+          "position": 0.52,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "spin",
+          "id": 2,
+          "time": 811,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "play",
+          "clip": "win",
+          "id": 3,
+          "time": 828,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "spin",
+          "id": 2,
+          "time": 878,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "win",
+          "id": 3,
+          "time": 878,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "ended",
+          "clip": "spin",
+          "id": 2,
+          "time": 1165,
+          "position": 0.210045,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "Won 40 credits."
+        }
+      ]
+    }
+  },
+  "failure": {
+    "url": "http://localhost:4217/",
+    "observations": [
+      {
+        "criterion": "AC-5",
+        "value": {
+          "storage": "blocked",
+          "entranceMedia": "404",
+          "spinPlayback": "rejected",
+          "result": "Won 40",
+          "pageErrors": []
+        }
+      }
+    ],
+    "errors": [],
+    "traces": {
+      "final": [
+        {
+          "event": "play",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 143,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "playing",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 163,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "play",
+          "clip": "play",
+          "id": 1,
+          "time": 203,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75
+        },
+        {
+          "event": "error",
+          "clip": "play",
+          "id": 1,
+          "time": 216,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin.  Loading board…"
+        },
+        {
+          "event": "rejected",
+          "clip": "play",
+          "id": 1,
+          "time": 216,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "5 credits per spin.  Loading board…",
+          "reason": "NotSupportedError"
+        },
+        {
+          "event": "play",
+          "clip": "spin",
+          "id": 2,
+          "time": 826,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "5 credits per spin."
+        },
+        {
+          "event": "rejected",
+          "clip": "spin",
+          "id": 2,
+          "time": 826,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.7,
+          "status": "5 credits per spin.",
+          "reason": "Verification: play rejected"
+        },
+        {
+          "event": "play",
+          "clip": "win",
+          "id": 3,
+          "time": 844,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        },
+        {
+          "event": "playing",
+          "clip": "win",
+          "id": 3,
+          "time": 865,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.75,
+          "status": "Won 40 credits."
+        }
+      ]
+    }
+  },
+  "pending": {
+    "url": "http://localhost:4217/",
+    "observations": [
+      {
+        "criterion": "AC-1/AC-5",
+        "value": {
+          "nativePendingPlay": "AbortError after mute",
+          "gamePlayable": true,
+          "events": [
+            "play",
+            "pause",
+            "rejected"
+          ]
+        }
+      }
+    ],
+    "errors": [],
+    "traces": {
+      "final": [
+        {
+          "event": "play",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 123,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "pause",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 183,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4
+        },
+        {
+          "event": "rejected",
+          "clip": "temple-loop",
+          "id": 0,
+          "time": 188,
+          "position": 0,
+          "rate": 1,
+          "volume": 0.4,
+          "reason": "AbortError"
+        }
+      ]
+    }
+  }
+}

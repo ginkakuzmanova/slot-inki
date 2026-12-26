@@ -1,0 +1,167 @@
+@let session = state();
+@let showBoard = playing() && session.phase !== 'unopened';
+@let sound = audio.state();
+<main class="scene" [class.scene--intro]="!showBoard">
+  <button
+    type="button"
+    class="game-button game-button--secondary sound-button"
+    aria-label="Sound"
+    [attr.aria-pressed]="sound === 'On'"
+    [attr.aria-description]="
+      sound === 'Ready' ? 'Sound will start when you activate Sound or Play.' : null
+    "
+    (click)="audio.toggle()"
+  >
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.75"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M3 9h4l5-4v14l-5-4H3z" />
+      @switch (sound) {
+        @case ('On') {
+          <path d="M15.5 9a4 4 0 0 1 0 6M18.5 6a8 8 0 0 1 0 12" />
+        }
+        @case ('Ready') {
+          <path d="m16 8 5 4-5 4z" />
+        }
+        @case ('Off') {
+          <path d="m16 9 6 6m0-6-6 6" />
+        }
+      }
+    </svg>
+  </button>
+  @if (showBoard) {
+    <section class="game" aria-labelledby="game-title">
+      <header class="game-header">
+        <h1 #title id="game-title" tabindex="-1">Slot Inki</h1>
+        <div class="actions">
+          <button
+            type="button"
+            class="game-button game-button--secondary"
+            aria-controls="paytable"
+            [attr.aria-expanded]="paytableOpen()"
+            (click)="paytableOpen.set(!paytableOpen())"
+          >
+            Paytable
+          </button>
+          <button type="button" class="game-button game-button--secondary" (click)="back()">
+            Back
+          </button>
+        </div>
+      </header>
+
+      <div class="cabinet">
+        <app-board-view
+          #board
+          [board]="reveal()?.board ?? session.board"
+          [winningRows]="winningRows()"
+        />
+      </div>
+
+      <div class="tray">
+        <div class="credits">
+          Credits <strong>{{ reveal()?.balance ?? session.balance }}</strong>
+        </div>
+        <div class="actions">
+          <button
+            type="button"
+            class="game-button game-button--secondary"
+            [disabled]="session.phase === 'revealing'"
+            (click)="reset()"
+          >
+            Reset
+          </button>
+          <button
+            type="button"
+            class="game-button game-button--primary"
+            aria-describedby="spin-status"
+            [disabled]="
+              board.status() !== 'ready' || session.phase === 'revealing' || !session.canAffordSpin
+            "
+            (click)="spin(board)"
+          >
+            Spin
+          </button>
+        </div>
+      </div>
+
+      <p class="game-status" id="spin-status" role="status">
+        @if (session.phase === 'revealing') {
+          Revealing result…
+        } @else {
+          @if (session.latestResult; as result) {
+            @if (result.creditsAwarded > 0) {
+              Won {{ result.creditsAwarded }} credits.
+            } @else {
+              No win.
+            }
+          } @else if (message() === '') {
+            {{ definition.spinCost }} credits per spin.
+          }
+          @if (message()) {
+            {{ message() }}
+          }
+          @if (!session.canAffordSpin) {
+            Not enough credits. Reset to play again.
+          }
+          @if (board.status() === 'failed') {
+            The board could not load. Go back and try Play again.
+          } @else if (board.status() === 'loading') {
+            Loading board…
+          }
+        }
+      </p>
+      <section id="paytable" class="paytable" aria-label="Paytable" [hidden]="!paytableOpen()">
+        <p>Each spin costs {{ definition.spinCost }} credits.</p>
+        <p>
+          Match identical symbols in a row starting from the left edge. Only the longest match in
+          each row pays. Awards from all winning rows add together.
+        </p>
+        <table aria-label="Awards per row">
+          <thead>
+            <tr>
+              <th scope="col">Matching symbols</th>
+              <th scope="col">Credits awarded</th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (award of definition.awards; track award.length) {
+              <tr>
+                <td>{{ award.length }}</td>
+                <td>{{ award.credits }}</td>
+              </tr>
+            }
+          </tbody>
+        </table>
+      </section>
+      @if (session.storageNotice) {
+        <p class="game-status" role="status">Your progress may be lost if you reload.</p>
+      }
+    </section>
+  } @else {
+    <section class="gateway" aria-labelledby="intro-title">
+      <h1 #title id="intro-title" tabindex="-1">
+        @if (introLogoUnavailable()) {
+          Slot Inki
+        } @else {
+          <img
+            class="intro-logo"
+            src="intro/slot-inki-logo.webp"
+            alt="Slot Inki"
+            width="1200"
+            height="400"
+            (error)="introLogoUnavailable.set(true)"
+          />
+        }
+      </h1>
+      <button type="button" class="game-button game-button--primary" (click)="play()">Play</button>
+    </section>
+  }
+</main>

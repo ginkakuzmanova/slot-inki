@@ -1,0 +1,80 @@
+:root {
+  color-scheme: dark;
+  --ink: #101722;
+  --limestone: #ffe9c9;
+  --muted: #c7c0b9;
+  --gold: #ffcc72;
+  --gold-light: #ffe3a2;
+  --focus: #91ffed;
+  --jade: #46c3a0;
+  --stone: #955c45;
+  --stone-light: #ce8e60;
+  --stone-shadow: #59392f;
+  --panel: #151d25;
+  --slate: #273644;
+  --slate-hover: #384a59;
+  --slate-border: #879eae;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--limestone);
+  background: var(--ink);
+  font:
+    1rem/1.5 system-ui,
+    sans-serif;
+}
+
+.game-button {
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.game-button--primary {
+  color: #26180e;
+  border-color: var(--gold-light);
+  background: linear-gradient(var(--gold), #e6a14c);
+  box-shadow: inset 0 -3px #ac6231;
+}
+
+.game-button--primary:hover:not(:disabled) {
+  background: var(--gold-light);
+}
+
+.game-button--secondary {
+  color: var(--limestone);
+  border-color: var(--slate-border);
+  background: var(--slate);
+}
+
+.game-button--secondary:hover:not(:disabled) {
+  background: var(--slate-hover);
+}
+
+.game-button:active:not(:disabled) {
+  box-shadow: inset 0 2px #16131a80;
+}
+
+.game-button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.game-button:disabled {
+  color: #ead3b3;
+  border-color: #8e775c;
+  background: #44392e;
+  box-shadow: none;
+  cursor: default;
+}
