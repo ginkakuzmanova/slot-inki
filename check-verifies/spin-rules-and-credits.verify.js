@@ -69,12 +69,16 @@ async (page) => {
   };
   const rendererOutlines = () => page.evaluate(() => {
     const board = ng.getComponent(document.querySelector('app-board-view'));
-    const graphics = board.renderer().app.stage.children.at(-1);
-    return graphics?.context?.instructions?.map(i => {
+    const graphics = board.renderer().app.stage.getChildByLabel('winning-outlines');
+    const positions = graphics?.context?.instructions?.map(i => {
       const data = i.data.path.instructions.at(-1).data;
       return data.slice(0, 2);
     }) ?? [];
+    return positions.filter((position, index) => index % 2 === 0)
+      .sort((a, b) => a[1] - b[1] || a[0] - b[0]);
   });
+  const winAnimating = () => page.evaluate(() => Boolean(
+    ng.getComponent(document.querySelector('app-board-view')).boardLayout.wins.animating));
   const snapshot = (board, amount, balance, charge = 5) =>
     ({version: 1, balance, latestResult: {board, creditsCharged: charge, creditsAwarded: amount}});
   const hold = () => page.evaluate(() => {
@@ -126,10 +130,12 @@ async (page) => {
   equal(await saved(), snapshot(win, 190, 285), 'one final settlement');
   equal(await page.getByRole('status').count(), 1, 'result has status role with implicit polite live behavior');
   equal(await rendererOutlines(), [[3,3],[103,3],[203,3],[3,103],[103,103],[203,103],[303,103]], 'actual canvas outline positions');
+  equal(await winAnimating(), true, 'winning symbols and splashes animate');
   await shot('combined-win');
   await button('Reset').click();
   await assertFresh();
   equal(await rendererOutlines(), [], 'reset removes outlines');
+  equal(await winAnimating(), false, 'reset cancels win animation');
   equal((await saved()).latestResult, null, 'reset removes prior result');
 
   await page.emulateMedia({reducedMotion: 'reduce'});
@@ -149,6 +155,7 @@ async (page) => {
     equal(await credits(), 95 + award, 'fixture balance');
     equal(await page.evaluate(() => window.samples), 25, 'one draw per cell');
     if (!award) equal(await rendererOutlines(), [], 'loss no canvas outlines');
+    equal(await winAnimating(), false, 'reduced motion skips win animation');
   }
   await shot('loss');
   console.log('AC-2/3: 25 draws per spin, both ends of all eight symbol buckets, fixture payouts 0/40/150/400, combined 190 and balance 285, seven exact canvas outlines');

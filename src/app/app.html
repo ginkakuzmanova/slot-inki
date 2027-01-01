@@ -1,5 +1,5 @@
 @let session = state();
-@let showBoard = playing() && session.phase !== 'unopened';
+@let showBoard = screen() === game && session.phase !== 'unopened';
 @let sound = audio.state();
 <main class="scene" [class.scene--intro]="!showBoard">
   <button
@@ -46,8 +46,8 @@
             type="button"
             class="game-button game-button--secondary"
             aria-controls="paytable"
-            [attr.aria-expanded]="paytableOpen()"
-            (click)="paytableOpen.set(!paytableOpen())"
+            [attr.aria-expanded]="game.paytable.open()"
+            (click)="game.paytable.toggle()"
           >
             Paytable
           </button>
@@ -60,21 +60,21 @@
       <div class="cabinet">
         <app-board-view
           #board
-          [board]="reveal()?.board ?? session.board"
-          [winningRows]="winningRows()"
+          [board]="game.spin.reveal()?.board ?? session.board"
+          [winningRows]="game.spin.winningRows()"
         />
       </div>
 
       <div class="tray">
         <div class="credits">
-          Credits <strong>{{ reveal()?.balance ?? session.balance }}</strong>
+          Credits <strong>{{ game.spin.reveal()?.balance ?? session.balance }}</strong>
         </div>
         <div class="actions">
           <button
             type="button"
             class="game-button game-button--secondary"
             [disabled]="session.phase === 'revealing'"
-            (click)="reset()"
+            (click)="game.spin.reset()"
           >
             Reset
           </button>
@@ -85,7 +85,7 @@
             [disabled]="
               board.status() !== 'ready' || session.phase === 'revealing' || !session.canAffordSpin
             "
-            (click)="spin(board)"
+            (click)="game.spin.spin(board)"
           >
             Spin
           </button>
@@ -102,11 +102,11 @@
             } @else {
               No win.
             }
-          } @else if (message() === '') {
+          } @else if (game.spin.message() === '') {
             {{ definition.spinCost }} credits per spin.
           }
-          @if (message()) {
-            {{ message() }}
+          @if (game.spin.message()) {
+            {{ game.spin.message() }}
           }
           @if (!session.canAffordSpin) {
             Not enough credits. Reset to play again.
@@ -118,7 +118,12 @@
           }
         }
       </p>
-      <section id="paytable" class="paytable" aria-label="Paytable" [hidden]="!paytableOpen()">
+      <section
+        id="paytable"
+        class="paytable"
+        aria-label="Paytable"
+        [hidden]="!game.paytable.open()"
+      >
         <p>Each spin costs {{ definition.spinCost }} credits.</p>
         <p>
           Match identical symbols in a row starting from the left edge. Only the longest match in
@@ -148,7 +153,7 @@
   } @else {
     <section class="gateway" aria-labelledby="intro-title">
       <h1 #title id="intro-title" tabindex="-1">
-        @if (introLogoUnavailable()) {
+        @if (intro.logoUnavailable()) {
           Slot Inki
         } @else {
           <img
@@ -157,7 +162,7 @@
             alt="Slot Inki"
             width="1200"
             height="400"
-            (error)="introLogoUnavailable.set(true)"
+            (error)="intro.logoFailed()"
           />
         }
       </h1>
